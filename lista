@@ -67,7 +67,7 @@ errorAjax.style.visibility = "hidden";
 var botonBuscar = document.querySelector("#buscar-paciente");
 botonBuscar.addEventListener("click",function(){
     var xhr = new XMLHttpRequest();
-    xhr.open("GET","https://raw.githubusercontent.com/sandralinar/lista.json/refs/heads/main/pacientes.json");
+    xhr.open("GET","https://github.com/slvalenzuela-2/lista-ajax.git");
 
     xhr.addEventListener("load",function(){
         if(xhr.status == 200){
